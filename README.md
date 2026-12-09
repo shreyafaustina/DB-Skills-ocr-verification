@@ -20,41 +20,41 @@ An end-to-end, offline-first, privacy-preserving Python + Streamlit application 
 
 ```text
 db-skills-ocr-system/
-â”œâ”€â”€ app.py                                # Streamlit multi-tab web application
-â”œâ”€â”€ requirements.txt                      # Python dependencies
-â”œâ”€â”€ README.md                             # Project documentation & setup guide
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ ground_truth.xlsx                 # Ground-truth answer sheet (20 trainees)
-â”‚   â””â”€â”€ synthetic_records/REC-01..REC-20/ # 60 synthetic documents + manifest.json
-â”œâ”€â”€ outputs/                              # Generated Excel workbooks, charts, benchmarks
-â”œâ”€â”€ submission/                           # Final assessment deliverables (Deliverables 2-6)
-â”œâ”€â”€ scripts/
-â”‚   â””â”€â”€ build_all_outputs.py              # Runs batch pipeline, evaluation, Excel, charts
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ config.py                         # Paths, thresholds, domain vocabularies, logging
-â”‚   â”œâ”€â”€ models.py                         # Dataclasses for OCR, extraction, and validation
-â”‚   â”œâ”€â”€ data_gen/generate_synthetic_data.py
-â”‚   â”œâ”€â”€ preprocessing/image_processor.py
-â”‚   â”œâ”€â”€ ocr/ocr_engine.py
-â”‚   â”œâ”€â”€ extraction/
-â”‚   â”‚   â”œâ”€â”€ rule_extractor.py
-â”‚   â”‚   â”œâ”€â”€ ai_extractor.py
-â”‚   â”‚   â””â”€â”€ hybrid_extractor.py
-â”‚   â”œâ”€â”€ validation/
-â”‚   â”‚   â”œâ”€â”€ field_validator.py
-â”‚   â”‚   â””â”€â”€ cross_verifier.py
-â”‚   â”œâ”€â”€ pipeline/document_pipeline.py
-â”‚   â”œâ”€â”€ export/excel_generator.py
-â”‚   â”œâ”€â”€ evaluation/evaluator.py
-â”‚   â”œâ”€â”€ experiments/benchmark_ocr_and_extraction.py
-â”‚   â”œâ”€â”€ analytics/
-â”‚   â”‚   â”œâ”€â”€ insights.py
-â”‚   â”‚   â””â”€â”€ nl_query.py
-â”‚   â””â”€â”€ utils/
-â”‚       â”œâ”€â”€ date_utils.py
-â”‚       â””â”€â”€ privacy.py
-â””â”€â”€ tests/
-    â””â”€â”€ test_pipeline.py                  # 14 pytest tests covering all 12 required scenarios
+|-- app.py                                # Streamlit multi-tab web application
+|-- requirements.txt                      # Python dependencies
+|-- README.md                             # Project documentation & setup guide
+|-- data/
+|   |-- ground_truth.xlsx                 # Ground-truth answer sheet (20 trainees)
+|   \-- synthetic_records/REC-01..REC-20/ # 60 synthetic documents + manifest.json
+|-- outputs/                              # Generated Excel workbooks, charts, benchmarks
+|-- submission/                           # Final assessment deliverables (Deliverables 2-6)
+|-- scripts/
+|   \-- build_all_outputs.py              # Runs batch pipeline, evaluation, Excel, charts
+|-- src/
+|   |-- config.py                         # Paths, thresholds, domain vocabularies, logging
+|   |-- models.py                         # Dataclasses for OCR, extraction, and validation
+|   |-- data_gen/generate_synthetic_data.py
+|   |-- preprocessing/image_processor.py
+|   |-- ocr/ocr_engine.py
+|   |-- extraction/
+|   |   |-- rule_extractor.py
+|   |   |-- ai_extractor.py
+|   |   \-- hybrid_extractor.py
+|   |-- validation/
+|   |   |-- field_validator.py
+|   |   \-- cross_verifier.py
+|   |-- pipeline/document_pipeline.py
+|   |-- export/excel_generator.py
+|   |-- evaluation/evaluator.py
+|   |-- experiments/benchmark_ocr_and_extraction.py
+|   |-- analytics/
+|   |   |-- insights.py
+|   |   \-- nl_query.py
+|   \-- utils/
+|       |-- date_utils.py
+|       \-- privacy.py
+\-- tests/
+    \-- test_pipeline.py                  # 14 pytest tests covering all 12 required scenarios
 ```
 
 ## Installation & Execution (Windows)
