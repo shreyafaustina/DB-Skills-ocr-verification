@@ -1,4 +1,4 @@
-﻿# DB Skills â€“ OCR-Based Document Processing and Verification System
+﻿# DB Skills OCR-Based Document Processing and Verification System
 
 An end-to-end, offline-first, privacy-preserving Python + Streamlit application that automates reading driver training application forms, Aadhaar samples, and driving licences, cross-verifies fields across documents, flags uncertain or invalid values as **Needs review** / **Failed**, and exports formatted Excel workbooks and manager insights.
 
