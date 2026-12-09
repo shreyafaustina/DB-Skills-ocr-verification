@@ -1,0 +1,16 @@
+{
+  "record_id": "REC-21",
+  "expected_fields": {
+    "Location": "Kochi",
+    "Name": "Meera Nair",
+    "Aadhaar Number": "XXXX-XXXX-7421",
+    "Date of Birth": "19-04-1997",
+    "Gender": "Female",
+    "Phone Number": "9000007421",
+    "Assessment Date": "05-12-2026",
+    "Licence Number": "KL0720220007421",
+    "Licence Type": "LMV",
+    "Licence Expiry Date": "19-06-2042",
+    "Check Status": "Verified"
+  }
+}

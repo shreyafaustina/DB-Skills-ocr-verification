@@ -1,0 +1,461 @@
+{
+  "ocr_comparison": {
+    "engines": {
+      "rapidocr": {
+        "total_time_sec": 168.86,
+        "avg_time_per_record_sec": 8.44,
+        "overall_field_accuracy_pct": 97.73,
+        "false_acceptances": 0,
+        "correctly_flagged": 12,
+        "field_metrics": [
+          {
+            "Field": "Location",
+            "Correct": 18,
+            "Total": 20,
+            "Accuracy (%)": 90.0
+          },
+          {
+            "Field": "Name",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Aadhaar Number",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Date of Birth",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Gender",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Phone Number",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Assessment Date",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Licence Number",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Licence Type",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Licence Expiry Date",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Check Status",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          }
+        ],
+        "avg_form_confidence": 0.8344,
+        "key_cases": {
+          "REC-01": {
+            "condition": "Clean",
+            "form_avg_conf": 0.8517,
+            "form_chars_extracted": 516,
+            "fields_matching_gt": "11/11",
+            "check_status": "Verified"
+          },
+          "REC-09": {
+            "condition": "Blurry document",
+            "form_avg_conf": 0.5495,
+            "form_chars_extracted": 5,
+            "fields_matching_gt": "8/11",
+            "check_status": "Needs review"
+          },
+          "REC-10": {
+            "condition": "Tilted document",
+            "form_avg_conf": 0.8426,
+            "form_chars_extracted": 422,
+            "fields_matching_gt": "11/11",
+            "check_status": "Verified"
+          },
+          "REC-11": {
+            "condition": "Handwritten document",
+            "form_avg_conf": 0.8458,
+            "form_chars_extracted": 522,
+            "fields_matching_gt": "10/11",
+            "check_status": "Needs review"
+          },
+          "REC-12": {
+            "condition": "Handwritten cursive form",
+            "form_avg_conf": 0.8503,
+            "form_chars_extracted": 526,
+            "fields_matching_gt": "10/11",
+            "check_status": "Needs review"
+          }
+        }
+      },
+      "tesseract": {
+        "total_time_sec": 49.71,
+        "avg_time_per_record_sec": 2.49,
+        "overall_field_accuracy_pct": 95.0,
+        "false_acceptances": 0,
+        "correctly_flagged": 12,
+        "field_metrics": [
+          {
+            "Field": "Location",
+            "Correct": 18,
+            "Total": 20,
+            "Accuracy (%)": 90.0
+          },
+          {
+            "Field": "Name",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Aadhaar Number",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Date of Birth",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Gender",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Phone Number",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Assessment Date",
+            "Correct": 18,
+            "Total": 20,
+            "Accuracy (%)": 90.0
+          },
+          {
+            "Field": "Licence Number",
+            "Correct": 17,
+            "Total": 20,
+            "Accuracy (%)": 85.0
+          },
+          {
+            "Field": "Licence Type",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Licence Expiry Date",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Check Status",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          }
+        ],
+        "avg_form_confidence": 0.8543,
+        "key_cases": {
+          "REC-01": {
+            "condition": "Clean",
+            "form_avg_conf": 0.896,
+            "form_chars_extracted": 523,
+            "fields_matching_gt": "11/11",
+            "check_status": "Verified"
+          },
+          "REC-09": {
+            "condition": "Blurry document",
+            "form_avg_conf": 0.1793,
+            "form_chars_extracted": 56,
+            "fields_matching_gt": "6/11",
+            "check_status": "Needs review"
+          },
+          "REC-10": {
+            "condition": "Tilted document",
+            "form_avg_conf": 0.9084,
+            "form_chars_extracted": 522,
+            "fields_matching_gt": "11/11",
+            "check_status": "Verified"
+          },
+          "REC-11": {
+            "condition": "Handwritten document",
+            "form_avg_conf": 0.858,
+            "form_chars_extracted": 527,
+            "fields_matching_gt": "10/11",
+            "check_status": "Needs review"
+          },
+          "REC-12": {
+            "condition": "Handwritten cursive form",
+            "form_avg_conf": 0.7741,
+            "form_chars_extracted": 520,
+            "fields_matching_gt": "8/11",
+            "check_status": "Needs review"
+          }
+        }
+      }
+    }
+  },
+  "extraction_comparison": {
+    "methods": {
+      "rule": {
+        "extraction_and_validation_time_sec": 0.0396,
+        "overall_field_accuracy_pct": 96.82,
+        "missing_extractions": 3,
+        "incorrect_extractions": 4,
+        "false_acceptances": 0,
+        "field_metrics": [
+          {
+            "Field": "Location",
+            "Correct": 18,
+            "Total": 20,
+            "Accuracy (%)": 90.0
+          },
+          {
+            "Field": "Name",
+            "Correct": 18,
+            "Total": 20,
+            "Accuracy (%)": 90.0
+          },
+          {
+            "Field": "Aadhaar Number",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Date of Birth",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Gender",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Phone Number",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Assessment Date",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Licence Number",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Licence Type",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Licence Expiry Date",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Check Status",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          }
+        ]
+      },
+      "ai": {
+        "extraction_and_validation_time_sec": 0.0622,
+        "overall_field_accuracy_pct": 97.73,
+        "missing_extractions": 3,
+        "incorrect_extractions": 2,
+        "false_acceptances": 0,
+        "field_metrics": [
+          {
+            "Field": "Location",
+            "Correct": 18,
+            "Total": 20,
+            "Accuracy (%)": 90.0
+          },
+          {
+            "Field": "Name",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Aadhaar Number",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Date of Birth",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Gender",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Phone Number",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Assessment Date",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Licence Number",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Licence Type",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Licence Expiry Date",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Check Status",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          }
+        ]
+      },
+      "hybrid": {
+        "extraction_and_validation_time_sec": 0.0907,
+        "overall_field_accuracy_pct": 97.73,
+        "missing_extractions": 3,
+        "incorrect_extractions": 2,
+        "false_acceptances": 0,
+        "field_metrics": [
+          {
+            "Field": "Location",
+            "Correct": 18,
+            "Total": 20,
+            "Accuracy (%)": 90.0
+          },
+          {
+            "Field": "Name",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Aadhaar Number",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Date of Birth",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Gender",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Phone Number",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Assessment Date",
+            "Correct": 19,
+            "Total": 20,
+            "Accuracy (%)": 95.0
+          },
+          {
+            "Field": "Licence Number",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Licence Type",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Licence Expiry Date",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          },
+          {
+            "Field": "Check Status",
+            "Correct": 20,
+            "Total": 20,
+            "Accuracy (%)": 100.0
+          }
+        ]
+      }
+    }
+  }
+}
